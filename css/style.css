@@ -1,0 +1,155 @@
+html, 
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+#pic{
+    width: 30px;
+    border-radius: 100%;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+/* General */
+.container1{
+    color: black;
+    padding: 30px 20px 10px 20px;
+}
+
+.cont{
+    border:none;
+    margin:20px;
+}
+
+p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: 0%;
+}
+
+.view{
+    display: block;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: underline;
+    margin: 30px 0px;
+}
+
+.foot{
+    color:white;
+    background: #202020;
+    text-align: center;
+    padding-top:5px;
+    padding-bottom: 10px;
+    margin: 0;
+}
+
+h4{
+    margin-bottom: 0px;
+}
+
+.foot p {
+    margin: 4px 0 0 0;
+}
+
+.recent{
+    display: block;
+    text-align:center;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+/* Intro Section */
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.boss{
+    width:182px;
+    height: 182px;
+    border-radius: 100%;
+    min-width: 182px;
+}
+
+.intro-text{
+    flex-grow: 1;
+}
+
+/* Blog post cards */
+.dp{
+    border-radius: 3px;
+    width:100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.cont img.dp {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 3px;
+}
+
+.toggle{
+    display: none;
+}
+
+/* Responsive Grid Layout */
+@media(min-width:800px){
+    body{
+        display: grid;
+        grid-template-columns: repeat(12,1fr);
+        grid-template-areas: 
+            "head head head head head head head head head head head head"
+            "container1 container1 container1 container1 container1 container1 container1 container1 container1 container1 container1 container1"
+            "recent recent recent recent recent recent recent recent recent recent recent recent"
+            "cont1 cont1 cont1 cont1 cont2 cont2 cont2 cont2 cont3 cont3 cont3 cont3"
+            "cont4 cont4 cont4 cont4 cont5 cont5 cont5 cont5 cont6 cont6 cont6 cont6"
+            "view view view view view view view view view view view view"
+            "foot foot foot foot foot foot foot foot foot foot foot foot";
+    }
+
+    .head{ grid-area: head; }
+    .container1{ grid-area: container1; padding: 50px 100px; }
+    .recent{ grid-area: recent; }
+    .cont1{ grid-area: cont1; }
+    .cont2{ grid-area: cont2; }
+    .cont3{ grid-area: cont3; }
+    .cont4{ grid-area: cont4; }
+    .cont5{ grid-area: cont5; }
+    .cont6{ grid-area: cont6; }
+    .view{ grid-area: view; }
+    .foot{ grid-area: foot; }
+}
+
+/* Mobile: stack intro section */
+@media(max-width:799px){
+    .intro {
+        flex-direction: column;
+        text-align: center;
+    }
+}
